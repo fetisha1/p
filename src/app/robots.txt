@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fetisha12.com/sitemap.xml
