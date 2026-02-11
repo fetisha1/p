@@ -9,6 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://fetisha12.com"),
   title: "Engineer. Designer. Builder. | Portfolio",
   description: "Multidisciplinary engineer and designer specializing in construction engineering and modern web development. Building structures, brands, and digital products.",
   keywords: ["Engineer", "Designer", "Builder", "Construction Engineering", "Web Development", "3D Portfolio", "React", "Next.js"],
